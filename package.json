@@ -88,5 +88,5 @@
     "url": "git+https://github.com/wojtekmaj/vitest-react-native.git"
   },
   "funding": "https://github.com/wojtekmaj/vitest-react-native?sponsor=1",
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }

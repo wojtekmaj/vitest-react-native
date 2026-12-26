@@ -6,5 +6,5 @@
     "tsc": "tsc --noEmit",
     "unit": "vitest run"
   },
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }
